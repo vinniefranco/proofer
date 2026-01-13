@@ -23,7 +23,7 @@ pub fn view(state: &State) -> Element<'_, Message> {
 fn view_main(state: &State) -> Element<'_, Message> {
     let header = row![
         Space::new().width(Fill),
-        button(text("Settings")).on_press(Message::ToggleSettings),
+        button(text("⚙")).on_press(Message::ToggleSettings),
     ];
 
     let input_editor = text_editor(&state.input)
